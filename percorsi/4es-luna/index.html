@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="it"><head><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Percorso Luna · 4 ES</title><style>body{margin:0;background:#fbf7ec;color:#1d1d1d;font-family:Verdana,Tahoma,Arial,sans-serif;font-size:19px;line-height:1.5}
+header{background:#1d3f73;color:#fff;padding:18px 16px;text-align:center}header .s{font-size:3rem;line-height:1}header h1{margin:4px 0 0;font-size:1.5rem}header p{margin:2px 0 0;font-size:1rem}
+main{max-width:640px;margin:0 auto;padding:12px 16px 90px}
+.m{background:#fff;border:2px solid #d9d2bf;border-radius:14px;padding:12px 14px;margin:14px 0}.m h2{margin:0 0 8px;font-size:1.25rem;color:#22314d}
+.b{display:block;border-radius:12px;padding:14px;margin:8px 0 0;min-height:56px;box-sizing:border-box;font-weight:bold;text-decoration:none}
+a.b{background:#1d3f73;color:#fff}.w{background:#eee9da;color:#4d4a42;border:2px dashed #b8b09a}.w small{display:block;font-weight:normal;font-size:.9rem}</style></head><body><header><div class="s" aria-hidden="true">☾</div><h1>Percorso Luna</h1><p>4 ES · 2° trimestre</p></header><main><section class="m"><h2>Italiano</h2><div class="b w">Orale<small>Materiale in preparazione</small></div><div class="b w">Scritto<small>Materiale in preparazione</small></div></section><section class="m"><h2>Matematica</h2><div class="b w">Orale<small>Materiale in preparazione</small></div><div class="b w">Scritto<small>Materiale in preparazione</small></div></section><section class="m"><h2>Inglese</h2><div class="b w">Orale<small>Materiale in preparazione</small></div><div class="b w">Scritto<small>Materiale in preparazione</small></div></section><section class="m"><h2>Spagnolo</h2><div class="b w">Orale<small>Materiale in preparazione</small></div><div class="b w">Scritto<small>Materiale in preparazione</small></div></section><section class="m"><h2>Scienze Umane</h2><div class="b w">Orale<small>Materiale in preparazione</small></div><div class="b w">Scritto<small>Materiale in preparazione</small></div></section><section class="m"><h2>Storia</h2><div class="b w">Primo orale<small>Materiale in preparazione</small></div><div class="b w">Secondo orale<small>Materiale in preparazione</small></div></section><section class="m"><h2>Filosofia</h2><div class="b w">Primo orale<small>Materiale in preparazione</small></div><div class="b w">Secondo orale<small>Materiale in preparazione</small></div></section><section class="m"><h2>Arte</h2><div class="b w">Primo orale<small>Materiale in preparazione</small></div><div class="b w">Secondo orale<small>Materiale in preparazione</small></div></section><section class="m"><h2>Diritto</h2><div class="b w">Primo orale<small>Materiale in preparazione</small></div><div class="b w">Secondo orale<small>Materiale in preparazione</small></div></section><section class="m"><h2>Fisica</h2><div class="b w">Primo orale<small>Materiale in preparazione</small></div><div class="b w">Secondo orale<small>Materiale in preparazione</small></div></section></main><!--AGG--><script>
+(function(){
+ var B="20261204103505",t0=Date.now(),touched=false,last=0;
+ ['click','keydown','touchstart'].forEach(function(e){addEventListener(e,function(){touched=true},{once:true,passive:true})});
+ function banner(){
+  if(document.getElementById('agg'))return;
+  var d=document.createElement('div');d.id='agg';d.setAttribute('role','alert');
+  d.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#b71c1c;color:#fff;padding:14px 16px;font:bold 18px Verdana,Arial,sans-serif;text-align:center';
+  d.innerHTML='\u00c8 disponibile una versione aggiornata. <button id="aggb" style="font:inherit;margin-left:8px;padding:8px 16px;border-radius:8px;border:2px solid #fff;background:#fff;color:#b71c1c;cursor:pointer">Aggiorna</button>';
+  document.body.appendChild(d);document.getElementById('aggb').onclick=function(){go(true)};
+ }
+ function go(){
+  fetch(location.href,{cache:'reload'}).then(function(){location.reload()},function(){location.reload()});
+ }
+ function check(){
+  if(Date.now()-last<30000)return;last=Date.now();
+  fetch("../../version.json?t="+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(v){
+   if(!v||!v.build||v.build===B)return;
+   var tried=false;try{tried=sessionStorage.getItem('agg_'+v.build)==='1'}catch(e){}
+   if(!tried&&!touched&&Date.now()-t0<10000){try{sessionStorage.setItem('agg_'+v.build,'1')}catch(e){}go()}
+   else banner();
+  }).catch(function(){});
+ }
+ check();
+ document.addEventListener('visibilitychange',function(){if(!document.hidden)check()});
+})();
+</script><!--/AGG--></body></html>
