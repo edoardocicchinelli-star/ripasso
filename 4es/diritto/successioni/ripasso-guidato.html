@@ -97,9 +97,18 @@ function prova(){const el=$('#prova');el.innerHTML='<h2>Prova finale</h2><p>12 d
   (function nx(){if(i>=all.length){z.innerHTML=`<div class="box ${s>=9?'ver':'gia'}"><b>Risultato: ${s} su ${all.length}</b><br>${s>=9?'Molto bene!':'Ripassa le parti e riprova.'}</div>`+(wr.length?'<h3>Da ripassare</h3>'+wr.map(x=>`<div class="rowres"><span><span>${x[0]}</span><br><b lang="en">${x[2]}</b></span></div>`).join(''):'')+'<button class="big" onclick="prova()">Rifai la prova</button>';return}
    z.innerHTML=`<p><b>Domanda ${i+1} di ${all.length}</b></p><div id="pq"></div>`;ask($('#pq'),all[i],ok=>{if(ok)s++;else wr.push(all[i]);i++;nx()})})()}}
 Object.keys(D.u).forEach(unit);parole();prova();go('guida');
-</script><!--AGG--><script>
+</script><!--PERC--><script>
 (function(){
- var B="20261217104954",t0=Date.now(),touched=false,last=0;
+ var m=/[?&]p=([34]es-(?:stella|luna)\/[a-z-]+)\/(\d)(?:&|$)/.exec(location.search);if(!m)return;
+ var u='../../../percorsi/'+m[1]+'/passo-',n=+m[2],s='flex:1;text-align:center;border-radius:12px;padding:12px 8px;font:bold 18px Verdana,Arial,sans-serif;text-decoration:none;';
+ var st=document.createElement('style');st.textContent='body{padding-bottom:90px}@media print{#perc{display:none!important}body{padding-bottom:0}}';document.head.appendChild(st);
+ var d=document.createElement('div');d.id='perc';d.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99998;background:#efe7d0;border-top:2px solid #d9d2bf;padding:10px 16px;display:flex;gap:10px';
+ d.innerHTML='<a style="'+s+'background:#fff;color:#22314d;border:3px solid #22314d" href="'+u+n+'.html?v=20261217105609">\u2190 Indietro</a><a style="'+s+'background:#1b5e20;color:#fff;border:3px solid #1b5e20" href="'+u+(n+1)+'.html?v=20261217105609">Avanti \u2192</a>';
+ document.body.appendChild(d);
+})();
+</script><!--/PERC--><!--AGG--><script>
+(function(){
+ var B="20261217105609",t0=Date.now(),touched=false,last=0;
  ['click','keydown','touchstart'].forEach(function(e){addEventListener(e,function(){touched=true},{once:true,passive:true})});
  function banner(){
   if(document.getElementById('agg'))return;

@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="it"><head><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Lord Randal e il teatro medievale · Percorso Stella</title><style>body{margin:0;background:#fbf7ec;color:#1d1d1d;font-family:Verdana,Tahoma,Arial,sans-serif;font-size:19px;line-height:1.5}
+header{background:#7a4b00;color:#fff;padding:18px 16px;text-align:center}header .s{font-size:3rem;line-height:1}header h1{margin:4px 0 0;font-size:1.5rem}header p{margin:2px 0 0;font-size:1rem}
+main{max-width:640px;margin:0 auto;padding:12px 16px 90px}
+.m{background:#fff;border:2px solid #d9d2bf;border-radius:14px;padding:12px 14px;margin:14px 0}.m h2{margin:0 0 8px;font-size:1.25rem;color:#22314d}
+.b{display:block;border-radius:12px;padding:14px;margin:8px 0 0;min-height:56px;box-sizing:border-box;font-weight:bold;text-decoration:none}
+a.b{background:#7a4b00;color:#fff}.w{background:#eee9da;color:#4d4a42;border:2px dashed #b8b09a}.w small{display:block;font-weight:normal;font-size:.9rem}
+header{position:relative}.giu{display:flex;gap:10px;margin:22px 0 0}.giu a{flex:1;text-align:center;border-radius:12px;padding:16px 8px;font-weight:bold;text-decoration:none;min-height:56px;box-sizing:border-box}
+.ind{background:#fff;color:#22314d;border:3px solid #22314d}.ava{background:#1b5e20;color:#fff;border:3px solid #1b5e20}
+.pn{font-size:1rem;font-weight:bold;color:#4d4a42;margin:6px 0}.m p{margin:0 0 10px}.nota{font-size:1rem;color:#4d4a42;margin-top:14px!important}
+.passi{list-style:none;margin:0;padding:0}.passi a{display:flex;gap:12px;align-items:center;background:#fff;border:2px solid #d9d2bf;border-radius:14px;padding:12px;margin:10px 0;color:#22314d;font-weight:bold;text-decoration:none;min-height:56px;box-sizing:border-box}
+.passi i{flex:0 0 40px;height:40px;border-radius:50%;background:#22314d;color:#fff;font-style:normal;display:flex;align-items:center;justify-content:center}</style></head><body><header><h1><span aria-hidden="true">★</span> Lord Randal e il teatro medievale</h1><p>Inglese · Scritto</p></header><main><p class="pn">Passo 3 di 4</p><section class="m"><h2>Allenati con le domande</h2><p>Rispondi alle domande sullo schermo. Se sbagli, leggi la spiegazione e riprova.</p><a class="b" href="../../../3es/inglese/lord-randal-teatro-medievale/ripasso-guidato.html?p=3es-stella/ing-scritto/3">Apri il ripasso guidato</a></section><div class="giu"><a class="ind" href="passo-2.html?v=20261217105609">← Indietro</a><a class="ava" href="passo-4.html?v=20261217105609">Avanti →</a></div></main><!--AGG--><script>
+(function(){
+ var B="20261217105609",t0=Date.now(),touched=false,last=0;
+ ['click','keydown','touchstart'].forEach(function(e){addEventListener(e,function(){touched=true},{once:true,passive:true})});
+ function banner(){
+  if(document.getElementById('agg'))return;
+  var d=document.createElement('div');d.id='agg';d.setAttribute('role','alert');
+  d.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#b71c1c;color:#fff;padding:14px 16px;font:bold 18px Verdana,Arial,sans-serif;text-align:center';
+  d.innerHTML='\u00c8 disponibile una versione aggiornata. <button id="aggb" style="font:inherit;margin-left:8px;padding:8px 16px;border-radius:8px;border:2px solid #fff;background:#fff;color:#b71c1c;cursor:pointer">Aggiorna</button>';
+  document.body.appendChild(d);document.getElementById('aggb').onclick=function(){go(true)};
+ }
+ function go(){
+  fetch(location.href,{cache:'reload'}).then(function(){location.reload()},function(){location.reload()});
+ }
+ function check(){
+  if(Date.now()-last<30000)return;last=Date.now();
+  fetch("../../../version.json?t="+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(v){
+   if(!v||!v.build||v.build===B)return;
+   var tried=false;try{tried=sessionStorage.getItem('agg_'+v.build)==='1'}catch(e){}
+   if(!tried&&!touched&&Date.now()-t0<10000){try{sessionStorage.setItem('agg_'+v.build,'1')}catch(e){}go()}
+   else banner();
+  }).catch(function(){});
+ }
+ check();
+ document.addEventListener('visibilitychange',function(){if(!document.hidden)check()});
+})();
+</script><!--/AGG--></body></html>
