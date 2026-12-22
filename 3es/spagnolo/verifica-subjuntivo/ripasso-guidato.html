@@ -1443,12 +1443,12 @@ if(location.hash==='#stampa')document.body.classList.add('print');
  var u='../../../percorsi/'+m[1]+'/passo-',n=+m[2],s='flex:1;text-align:center;border-radius:12px;padding:12px 8px;font:bold 18px Verdana,Arial,sans-serif;text-decoration:none;';
  var st=document.createElement('style');st.textContent='body{padding-bottom:90px}@media print{#perc{display:none!important}body{padding-bottom:0}}';document.head.appendChild(st);
  var d=document.createElement('div');d.id='perc';d.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99998;background:#efe7d0;border-top:2px solid #d9d2bf;padding:10px 16px;display:flex;gap:10px';
- d.innerHTML='<a style="'+s+'background:#fff;color:#22314d;border:3px solid #22314d" href="'+u+n+'.html?v=20261222100551">\u2190 Indietro</a><a style="'+s+'background:#1b5e20;color:#fff;border:3px solid #1b5e20" href="'+u+(n+1)+'.html?v=20261222100551">Avanti \u2192</a>';
+ d.innerHTML='<a style="'+s+'background:#fff;color:#22314d;border:3px solid #22314d" href="'+u+n+'.html?v=20261222103253">\u2190 Indietro</a><a style="'+s+'background:#1b5e20;color:#fff;border:3px solid #1b5e20" href="'+u+(n+1)+'.html?v=20261222103253">Avanti \u2192</a>';
  document.body.appendChild(d);
 })();
 </script><!--/PERC--><!--AGG--><script>
 (function(){
- var B="20261222100551",t0=Date.now(),touched=false,last=0;
+ var B="20261222103253",t0=Date.now(),touched=false,last=0;
  ['click','keydown','touchstart'].forEach(function(e){addEventListener(e,function(){touched=true},{once:true,passive:true})});
  function banner(){
   if(document.getElementById('agg'))return;
